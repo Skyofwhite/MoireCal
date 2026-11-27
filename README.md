@@ -86,7 +86,3 @@ Displayed content includes material sourced from UHDM:
 - [Sources and distribution status](SOURCES_AND_TERMS.md)
 
 The archive contains author-captured photographs and extracted iPhone JPEG inputs. Original UHDM digital source files are distributed separately under their original conditions. Dataset usage and redistribution conditions will be specified with the download release; no dataset license is assigned by this repository.
-
----
-
-**한국어 안내:** MoireCal 촬영 데이터셋의 소개 페이지입니다. Google Drive 업로드가 완료되면 위 **Dataset download** 항목에 다운로드 주소를 추가할 예정입니다.
