@@ -85,4 +85,4 @@ Displayed content includes material sourced from UHDM:
 - [UHDM repository](https://github.com/CVMI-Lab/UHDM)
 - [Sources and distribution status](SOURCES_AND_TERMS.md)
 
-The archive contains author-captured photographs and extracted iPhone JPEG inputs. Original UHDM digital source files are distributed separately under their original conditions. Dataset usage and redistribution conditions will be specified with the download release; no dataset license is assigned by this repository.
+The archive contains author-captured photographs and extracted iPhone JPEG inputs.
