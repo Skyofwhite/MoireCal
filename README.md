@@ -14,7 +14,7 @@ MoireCal contains camera photographs of displayed content and calibration patter
 | --- | --- |
 | Archive | `MoireCal.zip` |
 | Download size | Approximately **134.24 GB** |
-| Extracted size | Approximately **141.83 GB** |
+| Extracted size | Approximately **125.02 GB** |
 | Exposures | **2,562** |
 | Image files | **5,124** — 2,562 JPG files and 2,562 DNG files |
 
