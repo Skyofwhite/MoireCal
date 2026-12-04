@@ -6,7 +6,7 @@ MoireCal contains camera photographs of displayed content and calibration patter
 
 ## Dataset download
 
-**Google Drive: [link to be added.](https://drive.google.com/file/d/12br7Fq0jh8NxIShQjKQndZWR_aqO2U-V/view?usp=sharing)**
+**Google Drive: https://drive.google.com/file/d/12br7Fq0jh8NxIShQjKQndZWR_aqO2U-V/view?usp=sharing**
 
 <!-- GOOGLE_DRIVE_URL: Replace the line above with [Download MoireCal.zip](YOUR_GOOGLE_DRIVE_URL) after the upload is complete. -->
 
